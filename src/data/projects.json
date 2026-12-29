@@ -4,7 +4,14 @@
     "title": "SkyRoute Instagram MCP & API",
     "slug": "skyroute-instagram-mcp",
     "category": "AI & MCP",
-    "description": "Remote Streamable HTTP MCP Server, REST API, B2B Lead Generator CLI, and Analytics toolkit for real-time public Instagram data (profiles, Reels, Stories, comments) without login or proxies.",
+    "description": "Remote Streamable HTTP MCP Server, REST API, B2B Lead Generator CLI, and Analytics toolkit for real-time public Instagram, TikTok, and LinkedIn data without login or proxies.",
+    "image": "/images/projects/skyroute/og-image.png",
+    "images": [
+      "/images/projects/skyroute/og-image.png",
+      "/images/projects/skyroute/skyroute-instagram.png",
+      "/images/projects/skyroute/skyroute-tiktok.png",
+      "/images/projects/skyroute/skyroute-linkedin.png"
+    ],
     "github": "https://github.com/makashtekar/skyroute-instagram-mcp",
     "website": "https://skyrouteapi.com/mcp",
     "tags": ["MCP Server", "JavaScript", "Python", "REST API", "AI Agents"],
@@ -17,10 +24,36 @@
   },
   {
     "id": 2,
+    "title": "Follower Boost",
+    "slug": "follower-boost",
+    "category": "Android & SaaS",
+    "description": "Full-stack Instagram growth & analytics app built from scratch with a native Kotlin / Jetpack Compose Android client and Node.js backend. Features real-time timeframe deltas, follow-back tracking, and interactive Canvas growth charts.",
+    "image": "/images/projects/follower-boost/splash-horizontal.png",
+    "images": [
+      "/images/projects/follower-boost/splash-horizontal.png",
+      "/images/projects/follower-boost/overview.png",
+      "/images/projects/follower-boost/audience.png",
+      "/images/projects/follower-boost/welcome.png",
+      "/images/projects/follower-boost/login.png"
+    ],
+    "github": "https://github.com/makashtekar",
+    "website": "",
+    "tags": ["Kotlin", "Jetpack Compose", "Node.js", "TypeScript", "Android"],
+    "gradient": "from-pink-500 via-rose-600 to-slate-900",
+    "highlights": [
+      "Native Jetpack Compose UI with interactive Canvas growth chart",
+      "UTC-bucketed daily snapshot & timeframe delta analytics (Today/7D/30D/All)",
+      "Automated follow-back rate & roaming intel event tracking"
+    ]
+  },
+  {
+    "id": 3,
     "title": "Sathi TV",
     "slug": "sathi-tv",
     "category": "Streaming & Mobile",
     "description": "A full-featured content streaming and management ecosystem. Built the responsive web app, native Android/TV Kotlin client, Zoom SDK integration, and full-featured TypeScript admin panel.",
+    "image": "",
+    "images": [],
     "github": "https://github.com/makashtekar/sathitv-landing-page",
     "website": "https://gulab-tv-admin-panel.vercel.app",
     "tags": ["TypeScript", "Kotlin", "React", "Zoom SDK", "Admin Panel"],
@@ -32,11 +65,13 @@
     ]
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Populous Crypto Exchange",
     "slug": "populous-exchange",
     "category": "FinTech & Web3",
     "description": "Secure, real-time cryptocurrency trading platform. Engineered the trading interface, order book, live WebSocket market feeds, wallet integrations, and high-throughput dashboards.",
+    "image": "",
+    "images": [],
     "github": "https://github.com/makashtekar",
     "website": "",
     "tags": ["React", "Node.js", "WebSockets", "PostgreSQL", "Blockchain"],
@@ -48,11 +83,13 @@
     ]
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Populous XBRL",
     "slug": "populous-xbrl",
     "category": "FinTech & Data",
     "description": "Robust backend pipeline for financial XBRL document parsing, validation, and regulatory compliance. Automates extraction and structured storage of complex corporate reporting filings.",
+    "image": "",
+    "images": [],
     "github": "https://github.com/makashtekar/populous-xbrl",
     "website": "",
     "tags": ["Python", "Node.js", "XBRL", "SQL", "Compliance"],
@@ -64,11 +101,13 @@
     ]
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Non-Custodian Crypto Wallet",
     "slug": "non-custodian-wallet",
     "category": "Mobile & Web3",
     "description": "Privacy-first, user-controlled cryptocurrency mobile wallet empowering users with full asset sovereignty. Implements seed phrase management, multi-coin support, transaction signing, and biometric security.",
+    "image": "",
+    "images": [],
     "github": "https://github.com/makashtekar/trust-mobile-clone",
     "website": "",
     "tags": ["React Native", "Expo", "TypeScript", "Supabase", "Blockchain"],
@@ -80,11 +119,13 @@
     ]
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "AdCraft AI",
     "slug": "adcraft-ai",
     "category": "Generative AI",
     "description": "AI-powered advertising creative studio that streamlines campaign ideation, ad copywriting, and visual asset generation using modern TypeScript and Generative AI APIs.",
+    "image": "",
+    "images": [],
     "github": "https://github.com/makashtekar/Adcraft-AI",
     "website": "",
     "tags": ["TypeScript", "React", "Generative AI", "Prompt Engineering"],
@@ -96,11 +137,13 @@
     ]
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Paste App",
     "slug": "paste-app",
     "category": "Desktop (macOS)",
     "description": "Fast, lightweight clipboard productivity manager for macOS. Features instant clipboard history, fuzzy search, rich previews for text/images/files, global shortcuts, and local SQLite persistence.",
+    "image": "",
+    "images": [],
     "github": "https://github.com/makashtekar/paste-app",
     "website": "",
     "tags": ["Tauri v2", "Rust", "React", "TypeScript", "SQLite"],
@@ -112,11 +155,15 @@
     ]
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "Sky Route Node",
     "slug": "sky-route-node",
     "category": "Edge & Mobile P2P",
     "description": "Distributed peer-to-peer edge node platform combining a native Kotlin Android client with Cloudflare Workers edge routing for scalable, resilient network participation.",
+    "image": "/images/projects/skyroute/skyroute-node-hero.png",
+    "images": [
+      "/images/projects/skyroute/skyroute-node-hero.png"
+    ],
     "github": "https://github.com/makashtekar/earn-share-cloudflare",
     "website": "https://skyrouteapi.com",
     "tags": ["Cloudflare Workers", "Kotlin", "JavaScript", "P2P", "Edge"],

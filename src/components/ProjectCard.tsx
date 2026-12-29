@@ -6,6 +6,8 @@ export interface ProjectItem {
   slug: string;
   category: string;
   description: string;
+  image?: string;
+  images?: string[];
   github: string;
   website: string;
   tags: string[];
@@ -32,8 +34,17 @@ export default function ProjectCard({ project, onSelect }: ProjectCardProps) {
       }}
       className="group relative flex flex-col justify-between h-[280px] rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer text-left"
     >
-      {/* Stylized gradient + subtle code pattern background */}
-      <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} transition-transform duration-500 group-hover:scale-105`} />
+      {/* Stylized gradient or real project screenshot background */}
+      {project.image ? (
+        <img
+          src={project.image}
+          alt={project.title}
+          loading="lazy"
+          className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+      ) : (
+        <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} transition-transform duration-500 group-hover:scale-105`} />
+      )}
       <div
         className="absolute inset-0 opacity-15 pointer-events-none"
         style={{

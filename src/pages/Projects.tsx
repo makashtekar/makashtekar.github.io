@@ -1,10 +1,18 @@
 import { useState } from "react";
 import projectsData from "../data/projects.json";
 import ProjectCard, { ProjectItem } from "../components/ProjectCard";
-import { LuExternalLink, LuGithub, LuX, LuCheck } from "react-icons/lu";
+import { LuExternalLink, LuGithub, LuX, LuCheck, LuChevronLeft, LuChevronRight } from "react-icons/lu";
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
+  const [slideIdx, setSlideIdx] = useState(0);
+
+  const openProject = (project: ProjectItem) => {
+    setSelectedProject(project);
+    setSlideIdx(0);
+  };
+
+  const modalImages = selectedProject?.images?.filter(Boolean) || [];
 
   return (
     <section
@@ -62,7 +70,7 @@ export default function Projects() {
           <ProjectCard
             key={project.id}
             project={project}
-            onSelect={setSelectedProject}
+            onSelect={openProject}
           />
         ))}
       </div>
@@ -102,20 +110,80 @@ export default function Projects() {
               </button>
             </div>
 
-            {/* Modal Banner */}
-            <div
-              className={`h-36 bg-gradient-to-br ${selectedProject.gradient} p-6 flex flex-col justify-end relative`}
-            >
-              <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent" />
-              <div className="relative z-10">
-                <span className="font-mono text-[11px] text-sky-400">
-                  projects / {selectedProject.slug}
-                </span>
-                <h3 className="text-2xl font-extrabold text-white mt-0.5">
-                  {selectedProject.title}
-                </h3>
+            {/* Modal Banner / Image Carousel */}
+            {modalImages.length > 0 ? (
+              <div className="relative h-64 sm:h-72 bg-zinc-900 overflow-hidden select-none">
+                <img
+                  src={modalImages[slideIdx % modalImages.length]}
+                  alt={`${selectedProject.title} screenshot ${slideIdx + 1}`}
+                  className="w-full h-full object-contain bg-zinc-950"
+                />
+                <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-zinc-950 via-zinc-950/60 to-transparent pointer-events-none" />
+
+                {modalImages.length > 1 && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setSlideIdx((prev) => (prev - 1 + modalImages.length) % modalImages.length)
+                      }
+                      aria-label="Previous image"
+                      className="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-sky-500 text-white hover:text-zinc-950 flex items-center justify-center border border-zinc-700 transition-colors"
+                    >
+                      <LuChevronLeft className="w-4 h-4" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setSlideIdx((prev) => (prev + 1) % modalImages.length)
+                      }
+                      aria-label="Next image"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-zinc-900/80 hover:bg-sky-500 text-white hover:text-zinc-950 flex items-center justify-center border border-zinc-700 transition-colors"
+                    >
+                      <LuChevronRight className="w-4 h-4" />
+                    </button>
+                    <div className="absolute bottom-3 right-5 flex items-center gap-1.5 z-10">
+                      {modalImages.map((_, i) => (
+                        <button
+                          key={i}
+                          type="button"
+                          onClick={() => setSlideIdx(i)}
+                          aria-label={`Go to image ${i + 1}`}
+                          className={`h-1.5 rounded-full transition-all ${
+                            i === slideIdx % modalImages.length
+                              ? "w-5 bg-sky-400"
+                              : "w-1.5 bg-zinc-500 hover:bg-zinc-300"
+                          }`}
+                        />
+                      ))}
+                    </div>
+                  </>
+                )}
+
+                <div className="absolute bottom-3 left-6 z-10">
+                  <span className="font-mono text-[11px] text-sky-400">
+                    projects / {selectedProject.slug}
+                  </span>
+                  <h3 className="text-xl sm:text-2xl font-extrabold text-white mt-0.5">
+                    {selectedProject.title}
+                  </h3>
+                </div>
               </div>
-            </div>
+            ) : (
+              <div
+                className={`h-36 bg-gradient-to-br ${selectedProject.gradient} p-6 flex flex-col justify-end relative`}
+              >
+                <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent" />
+                <div className="relative z-10">
+                  <span className="font-mono text-[11px] text-sky-400">
+                    projects / {selectedProject.slug}
+                  </span>
+                  <h3 className="text-2xl font-extrabold text-white mt-0.5">
+                    {selectedProject.title}
+                  </h3>
+                </div>
+              </div>
+            )}
 
             {/* Modal Body */}
             <div className="p-6 flex flex-col gap-5">
