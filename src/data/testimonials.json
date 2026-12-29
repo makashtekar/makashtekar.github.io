@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "author": "Global SaaS Client · Upwork",
+    "role": "Founder, B2B Analytics Platform",
+    "quote": "Mukesh delivered our full-stack React & Node.js dashboard ahead of schedule and automated our entire data pipeline with n8n. Rare combination of deep backend knowledge and clean UI execution.",
+    "tag": "Full-Stack & Automation",
+    "date": "2025"
+  },
+  {
+    "id": 2,
+    "author": "E-Commerce Brand · Fiverr Pro",
+    "role": "Head of Digital Operations",
+    "quote": "Outstanding Shopify and custom API integration work. Mukesh solved complex webhook and storefront performance bottlenecks that two previous agencies struggled with.",
+    "tag": "Shopify & APIs",
+    "date": "2024"
+  },
+  {
+    "id": 3,
+    "author": "FinTech Engineering Team",
+    "role": "Product Lead, Web3 & Data Systems",
+    "quote": "From real-time WebSocket exchange interfaces to automated XBRL financial parsing, Mukesh consistently ships reliable, production-hardened code.",
+    "tag": "FinTech & Web3",
+    "date": "2022"
+  }
+]

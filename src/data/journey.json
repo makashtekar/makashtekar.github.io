@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "year": "2009 - 2012",
+    "title": "Bachelor of Computer Application (BCA)",
+    "institution": "Vir Narmad South Gujarat University",
+    "description": "Completed foundational computer science and software engineering studies covering algorithms, database management systems, and object-oriented programming.",
+    "type": "education",
+    "skills": ["Computer Science", "Algorithms", "DBMS", "OOP"]
+  },
+  {
+    "id": 2,
+    "year": "Nov 2013 - May 2014",
+    "title": "Senior Web Application Developer",
+    "institution": "Logicia & SEW Capital",
+    "description": "Built and maintained enterprise web applications, led architectural design and performance optimization across PHP, JavaScript, jQuery, and MySQL stacks.",
+    "type": "work",
+    "skills": ["PHP", "JavaScript", "MySQL", "Architecture", "jQuery"]
+  },
+  {
+    "id": 3,
+    "year": "Sep 2014 - Present",
+    "title": "Freelance Full-Stack & AI Automation Engineer",
+    "institution": "Fiverr / Upwork (Global Clients)",
+    "description": "Delivering high-impact full-stack SaaS platforms, AI agent pipelines, n8n automations, and complex third-party API integrations for international clients over 10+ years.",
+    "type": "work",
+    "skills": ["React", "Node.js", "n8n", "Python", "PHP", "AWS"]
+  },
+  {
+    "id": 4,
+    "year": "Jun 2017 - Jun 2022",
+    "title": "Full-Stack & Blockchain Developer",
+    "institution": "Populous World",
+    "description": "Engineered a real-time Cryptocurrency Exchange platform (order book, WebSockets, wallet integrations) and built Populous XBRL financial document extraction & compliance systems.",
+    "type": "work",
+    "skills": ["Blockchain", "Solidity", "Ethereum", "Node.js", "React", "XBRL"]
+  },
+  {
+    "id": 5,
+    "year": "Sep 2023 - Apr 2024",
+    "title": "Full-Stack Developer",
+    "institution": "Praella",
+    "description": "Specialized in Shopify Plus e-commerce engineering, building custom embedded Shopify apps, high-converting storefronts, and scalable Node.js/React integrations.",
+    "type": "work",
+    "skills": ["Shopify", "React", "Node.js", "Tailwind CSS", "TypeScript"]
+  },
+  {
+    "id": 6,
+    "year": "2025 - Present",
+    "title": "Founder & AI / MCP Systems Architect",
+    "institution": "SkyRoute API & Ecosystem",
+    "description": "Architected SkyRoute API, Remote Streamable HTTP MCP Servers, B2B Lead Generation CLIs, Instagram Analytics toolkits, and the Sky Route Node P2P edge platform.",
+    "type": "work",
+    "skills": ["MCP Servers", "AI Agents", "Cloudflare Workers", "Python", "Kotlin"]
+  },
+  {
+    "id": 7,
+    "year": "Mar 2026",
+    "title": "Google AI Fundamentals & Professional Certifications",
+    "institution": "Google & Udemy",
+    "description": "Earned Google AI Fundamentals (Mar 2026) alongside specialized certifications in React JS Development and Ethereum Blockchain Smart Contracts.",
+    "type": "education",
+    "skills": ["Generative AI", "Google AI", "React.js", "Ethereum"]
+  }
+]

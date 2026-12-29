@@ -1,0 +1,46 @@
+{
+  "skills": [
+    {
+      "category": "AI, Agents & Automation",
+      "items": ["Generative AI", "MCP Servers", "n8n (Automation)", "LangChain", "OpenAI API", "Python"]
+    },
+    {
+      "category": "Frontend & Mobile",
+      "items": ["React.js", "Next.js", "Vue.js", "TypeScript", "Tailwind CSS", "React Native", "Kotlin", "Flutter"]
+    },
+    {
+      "category": "Backend & Databases",
+      "items": ["Node.js", "NestJS", "PHP", "Laravel", "PostgreSQL", "MongoDB", "Supabase", "SQLite"]
+    },
+    {
+      "category": "Cloud, DevOps & Blockchain",
+      "items": ["AWS", "Cloudflare Workers", "Docker", "Kubernetes", "Solidity", "Ethereum", "Tauri / Rust"]
+    }
+  ],
+  "services": [
+    {
+      "title": "AI Agents & MCP Development",
+      "filename": "mcp_agents.py",
+      "description": "Building production Model Context Protocol (MCP) servers, autonomous AI agents, and automated n8n / LangChain workflows.",
+      "tech": ["MCP", "OpenAI / Gemini", "n8n", "Python"]
+    },
+    {
+      "title": "Full-Stack Web & SaaS",
+      "filename": "web_saas.tsx",
+      "description": "Architecting scalable SaaS platforms, admin dashboards, and Shopify apps with React, Next.js, Node.js, and Laravel.",
+      "tech": ["React / Next.js", "TypeScript", "Node.js", "Laravel"]
+    },
+    {
+      "title": "Mobile & Desktop Apps",
+      "filename": "cross_platform.kt",
+      "description": "Shipping native Android (Kotlin), cross-platform (React Native / Flutter), and lightweight macOS desktop apps (Tauri + Rust).",
+      "tech": ["Kotlin", "React Native", "Flutter", "Tauri / Rust"]
+    },
+    {
+      "title": "Cloud & Blockchain Systems",
+      "filename": "cloud_web3.sol",
+      "description": "Designing high-throughput cloud infrastructure (AWS, Cloudflare Workers, Docker) and secure Web3 / Solidity smart contracts.",
+      "tech": ["AWS", "Cloudflare", "Docker", "Solidity"]
+    }
+  ]
+}
